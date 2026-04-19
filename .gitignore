@@ -1,0 +1,16 @@
+# Archivos de Android Studio / IntelliJ
+.idea/
+*.iml
+
+# Gradle
+.gradle/
+build/
+
+# Archivos locales
+local.properties
+
+# Otros
+.DS_Store
+/captures
+.externalNativeBuild
+.cxx
